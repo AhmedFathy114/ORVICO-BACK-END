@@ -8,7 +8,7 @@ import swaggerSpec from "./swagger.js";
 
 const app = express();
 
-app.use(cors({
+app.use(cors({ 
     origin:"*",
     methods: ['get', 'POST', 'PUT', 'DELETE', 'OPTIONS'],
     alloweHeaders: ['Content-Type, Authorization','Accept-Language'],
